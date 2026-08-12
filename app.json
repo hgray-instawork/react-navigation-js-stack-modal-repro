@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "React Navigation Stacked Modal Repro",
+    "slug": "react-navigation-js-stack-modal-repro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.hgrayinstawork.reactnavigationstackedmodalrepro"
+    },
+    "ios": {
+      "bundleIdentifier": "com.hgrayinstawork.reactnavigationstackedmodalrepro",
+      "supportsTablet": true
+    }
+  }
+}
